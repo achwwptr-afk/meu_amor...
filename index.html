@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eee4d5">
+  <title>For meu_amor ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+    :root{--paper:#f7f0e6;--paper2:#efe3d2;--ink:#514238;--muted:#887768;--rose:#a66f68;--line:#d9c8b5;--white:#fffaf3}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E")}
+    a{color:inherit}
+    .wrap{width:min(920px,calc(100% - 36px));margin:auto}
+    .top{padding:22px 0;display:flex;justify-content:space-between;align-items:center;font-size:.76rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+    .brand{font-family:"Cormorant Garamond",serif;font-size:1.35rem;letter-spacing:.04em;text-transform:none;color:var(--ink)}
+    .hero{min-height:78vh;display:grid;place-items:center;text-align:center;padding:52px 0 76px;position:relative}
+    .hero:before,.hero:after{content:"✳";position:absolute;color:#b88d78;font-size:2rem;opacity:.55}
+    .hero:before{top:16%;left:8%;transform:rotate(-18deg)}.hero:after{right:9%;bottom:17%;font-size:1.5rem}
+    .eyebrow{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3,.serif{font-family:"Cormorant Garamond",serif;font-weight:500}
+    h1{font-size:clamp(3.5rem,10vw,7rem);line-height:.9;margin:22px 0;color:#654e42}
+    .hero p{max-width:460px;margin:22px auto 30px;color:var(--muted);font-family:"Cormorant Garamond",serif;font-size:1.35rem}
+    .seal{width:72px;height:72px;border:1px solid #bd9b85;border-radius:50%;display:grid;place-items:center;margin:0 auto 24px;color:var(--rose);font-size:1.6rem}
+    .button{border:1px solid var(--rose);background:var(--rose);color:#fffaf3;padding:12px 23px;border-radius:2px;text-decoration:none;display:inline-block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:.2s}
+    .button:hover{background:#875851;transform:translateY(-2px)}
+    .section{padding:76px 0;border-top:1px solid var(--line)}
+    .section-head{text-align:center;margin-bottom:34px}
+    .section-head h2{font-size:clamp(2.4rem,6vw,3.7rem);margin:8px 0;color:#654e42}
+    .section-head p{color:var(--muted);font-family:"Cormorant Garamond",serif;font-size:1.15rem}
+    .letter-card{max-width:680px;margin:auto;background:var(--white);padding:clamp(26px,6vw,54px);border:1px solid var(--line);box-shadow:8px 8px 0 #e9dccb;position:relative}
+    .letter-card:before{content:"";position:absolute;inset:10px;border:1px solid #eadfd1;pointer-events:none}
+    .letter-inner{position:relative}
+    .letter-date{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rose)}
+    .letter-card h3{font-size:2rem;margin:16px 0}
+    .letter-card p{color:#6c5b4e}
+    .signature{font-family:"Cormorant Garamond",serif;font-size:1.6rem;color:var(--rose);margin-top:26px}
+    .photos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .photo{background:var(--white);padding:10px 10px 16px;box-shadow:0 5px 18px #6b55421a;transform:rotate(-1.5deg)}
+    .photo:nth-child(2){transform:rotate(1.7deg);margin-top:24px}
+    .photo:nth-child(3){transform:rotate(-.5deg);margin-top:7px}
+    .photo-frame{aspect-ratio:4/5;background:linear-gradient(145deg,#e7d7c5,#cdb7a1);display:grid;place-items:center;overflow:hidden;color:#806d5e;text-align:center;padding:12px;font-family:"Cormorant Garamond",serif;font-size:1.15rem}
+    .photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+    .caption{text-align:center;font-family:"Cormorant Garamond",serif;font-size:1.15rem;margin:12px 0 0;color:#705c4e}
+    .hint{text-align:center;font-size:.78rem;color:var(--muted);margin-top:24px}
+    .wishes{max-width:700px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .wish{border:1px solid var(--line);padding:22px;background:#f9f3ea}
+    .wish .num{font-size:.7rem;letter-spacing:.16em;color:var(--rose)}
+    .wish p{font-family:"Cormorant Garamond",serif;font-size:1.3rem;margin:8px 0 0;line-height:1.35}
+    .final{padding:80px 0 90px;text-align:center;background:#eee2d3;border-top:1px solid var(--line)}
+    .final h2{font-size:clamp(2.7rem,7vw,4.5rem);margin:12px 0}
+    .final p{max-width:480px;margin:0 auto 20px;color:var(--muted);font-family:"Cormorant Garamond",serif;font-size:1.3rem}
+    footer{text-align:center;padding:20px;color:var(--muted);font-size:.7rem;letter-spacing:.12em}
+    .hidden-note{display:none;margin:24px auto 0;max-width:520px;padding:22px;background:var(--white);border:1px dashed #bd9b85;font-family:"Cormorant Garamond",serif;font-size:1.3rem}
+    .hidden-note.show{display:block;animation:fade .5s ease}
+    @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    @media(max-width:650px){.photos{grid-template-columns:1fr 1fr}.photo:nth-child(3){display:none}.wishes{grid-template-columns:1fr}.top{font-size:.63rem}.hero{min-height:70vh}}
+  </style>
+</head>
+<body>
+  <header class="top wrap">
+    <div class="brand">a little keepsake ♡</div>
+    <div>made just for you</div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <div class="seal">♡</div>
+        <div class="eyebrow">a small celebration of you</div>
+        <h1>Happy<br>Birthday,<br><em>meu_amor</em></h1>
+        <p>For your new chapter, and for all the little things that make you, you.</p>
+        <a class="button" href="#letter">Open your letter</a>
+      </div>
+    </section>
+
+    <section class="section" id="letter">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">chapter one · from me to you</div>
+          <h2>A letter for your day</h2>
+          <p>A few words I hope you keep.</p>
+        </div>
+        <article class="letter-card">
+          <div class="letter-inner">
+            <div class="letter-date">To meu_amor · on your birthday</div>
+            <h3>Dear you,</h3>
+            <p>Happy birthday. I hope today reminds you how much good you bring into the world, simply by being yourself.</p>
+            <p>I hope this next chapter is gentle with you. May you find reasons to be proud of yourself, courage for the things that feel difficult, and little moments that make ordinary days feel special.</p>
+            <p>Thank you for the memories we have made and for the small moments that became meaningful just because they happened. I may not have a grand present, but I wanted to make you something with time, care, and a little piece of my heart.</p>
+            <p>Keep growing at your own pace. I’m wishing you happiness that feels peaceful, dreams that feel possible, and people around you who remind you that you matter.</p>
+            <p class="signature">With so much care, ♡</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="memories">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">chapter two · little moments</div>
+          <h2>Our photo memories</h2>
+          <p>Some moments deserve a place to stay.</p>
+        </div>
+        <div class="photos">
+          <div class="photo"><div class="photo-frame"><img src="images/memory-1.jpg" alt="A favorite memory" onerror="this.remove();this.parentElement.textContent='Add your first favorite photo here ♡'"></div><div class="caption">a moment to keep</div></div>
+          <div class="photo"><div class="photo-frame"><img src="images/memory-2.jpg" alt="Another favorite memory" onerror="this.remove();this.parentElement.textContent='A little moment, forever remembered'"></div><div class="caption">one of my favorites</div></div>
+          <div class="photo"><div class="photo-frame"><img src="images/memory-3.jpg" alt="A special memory" onerror="this.remove();this.parentElement.textContent='A memory that makes me smile'"></div><div class="caption">just because</div></div>
+        </div>
+        <p class="hint">To add your pictures, place them in the <strong>images</strong> folder and name them memory-1.jpg, memory-2.jpg, and memory-3.jpg.</p>
+      </div>
+    </section>
+
+    <section class="section" id="wishes">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">chapter three · for the year ahead</div>
+          <h2>Wishes for your future</h2>
+          <p>May life bring you more of the things that make you feel alive.</p>
+        </div>
+        <div class="wishes">
+          <div class="wish"><div class="num">01 / HAPPINESS</div><p>May you find joy in the big milestones and in the smallest, quietest days.</p></div>
+          <div class="wish"><div class="num">02 / COURAGE</div><p>May you trust yourself enough to try, learn, and begin again whenever you need.</p></div>
+          <div class="wish"><div class="num">03 / PEACE</div><p>May your heart feel lighter, your mind feel calmer, and your days feel kinder.</p></div>
+          <div class="wish"><div class="num">04 / DREAMS</div><p>May the things you work for slowly find their way into your life.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap">
+        <div class="eyebrow">one last little surprise</div>
+        <h2>Here's to you, meu_amor.</h2>
+        <p>Another year of becoming. I hope you never forget that your story is worth celebrating.</p>
+        <button class="button" id="surpriseBtn" type="button">A tiny extra surprise ♡</button>
+        <div class="hidden-note" id="surpriseNote">If this year gets busy or difficult, remember to pause and notice how far you’ve come. I’m cheering for you, today and in all the chapters ahead. ♡</div>
+      </div>
+    </section>
+  </main>
+  <footer>MADE WITH CARE · JUST FOR MEU_AMOR ♡</footer>
+  <script>
+    const btn = document.getElementById('surpriseBtn');
+    const note = document.getElementById('surpriseNote');
+    btn.addEventListener('click', () => {
+      note.classList.toggle('show');
+      btn.textContent = note.classList.contains('show') ? 'Close the note ♡' : 'A tiny extra surprise ♡';
+    });
+  </script>
+</body>
+</html>
